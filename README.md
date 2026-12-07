@@ -233,7 +233,7 @@ Check the node's `logs` output for detailed information including:
 ## Support
 
 - **Issues**: [GitHub Issues](https://github.com/griptape-ai/griptape-nodes-library-sam3/issues)
-- **Griptape Community**: [Griptape Discord](https://discord.gg/griptape)
+- **Griptape Community**: [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 - **Documentation**: [Griptape Nodes Docs](https://github.com/griptape-ai/griptape-nodes)
 
 ## Related Projects
